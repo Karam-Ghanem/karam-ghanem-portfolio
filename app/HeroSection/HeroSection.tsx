@@ -111,7 +111,7 @@ export function HeroSection() {
                             _hover={{ bg: "whiteAlpha.100" }}
                             w={{ base: "100%", sm: "auto" }}
                         >
-                            <a href="/cv.pdf" download>
+                            <a href="/Karam_Ghanem_FullStack_CV.pdf" download>
                                 <Icon as={FiDownload} />
                                 Download CV
                             </a>
