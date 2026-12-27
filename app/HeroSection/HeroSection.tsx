@@ -69,7 +69,7 @@ export function HeroSection() {
                         color="#F8FAFC"
                         overflowWrap="anywhere"
                     >
-                        Karam Ghanaem
+                        Karam Ghanem
                     </Heading>
 
                     <Text
