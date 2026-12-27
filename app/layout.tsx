@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Karam-Ghanaem",
+  title: "Karam-Ghanem",
   description:
-    "portfolio of Karam Ghanaem featuring Next.js, TypeScript, Chakra UI v3, Prisma, React Query, and Dockerized applications.",
+    "portfolio of Karam Ghanem featuring Next.js, TypeScript, Chakra UI v3, Prisma, React Query, and Dockerized applications.",
 };
 
 

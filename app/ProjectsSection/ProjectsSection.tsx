@@ -23,7 +23,7 @@ export const projectsData = [
         id: "nike-store",
         title: "Nike Store - Full-Stack E-Commerce Platform",
         description:
-            "A full-stack e-commerce platform built with Next.js and TypeScript featuring product management, shopping cart, favorites, reviews, and an admin dashboard. It integrates a Gemini AI assistant, authentication with NextAuth, image uploads, Redis rate limiting, and Docker support.",
+            "An e-commerce app with a storefront, an admin dashboard and an AI shopping assistant. Educational project, not affiliated with Nike.",
         image: "/nike-store-project-img.jpeg",
         tags: [
             "Next.js",
@@ -88,8 +88,7 @@ export function ProjectsSection() {
                         fontFamily="Georgia, serif"
                         lineHeight="1.7"
                     >
-                        A curated selection of full-stack builds and planned concepts
-                        spanning e-commerce, workflows, and reporting dashboards.
+                        A closer look at what I have built and how I built it.
                     </Text>
                 </Stack>
 
@@ -232,6 +231,10 @@ export function ProjectsSection() {
                                             ))}
                                         </Flex>
                                     </Stack>
+
+                                    <a href="/projects/nike-store" style={{ color: "#00C8FF", fontWeight: 600, fontSize: "14px" }}>
+                                        Read the case study
+                                    </a>
 
                                     {/* أزرار Code و Live Demo */}
                                     <Flex

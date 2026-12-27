@@ -21,7 +21,7 @@ export const servicesData = [
         description:
             "Crafting responsive interfaces with Next.js, TypeScript, and Chakra UI v3 with light/dark color mode support.",
         items: [
-            "Mobile menus, favorites & interactive UI states",
+            "Accessible menus & interactive UI states",
             "next-themes color mode & responsive layouts",
             "Clean component structure & metadata setup",
         ],
@@ -39,17 +39,6 @@ export const servicesData = [
     },
     {
         number: "03",
-        title: "E-Commerce Systems",
-        description:
-            "Engineering commerce flows demonstrated in the Nike Store build, from catalog discovery to assisted shopping.",
-        items: [
-            "Product catalogs, favorites & cart interactions",
-            "AI shopping assistant integration",
-            "Order & state consistency across sessions",
-        ],
-    },
-    {
-        number: "04",
         title: "Containerization & Docs",
         description:
             "Packaging applications for repeatable local and production runs with clear portfolio documentation.",

@@ -99,7 +99,7 @@ export function Footer() {
                             fontWeight="semibold"
                             _hover={{ opacity: 0.94 }}
                         >
-                            <a href="#contact">Book a Call</a>
+                            <a href="/#contact">Book a Call</a>
                         </Button>
 
                         <Button
@@ -115,7 +115,7 @@ export function Footer() {
                                 borderColor: "#00C8FF",
                             }}
                         >
-                            <a href="/resume.pdf" download>
+                            <a href="/Karam_Ghanem_FullStack_CV.pdf" download>
                                 Download CV
                             </a>
                         </Button>
