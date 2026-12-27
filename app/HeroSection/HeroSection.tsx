@@ -162,30 +162,6 @@ export function HeroSection() {
                     mt={{ base: 2, lg: 0 }}
                 >
                     <Box
-                        position="absolute"
-                        top={{ base: "-12px", sm: "-18px" }}
-                        left={{ base: "8px", sm: "-14px" }}
-                        zIndex={2}
-                        bg="#0B152B"
-                        border="1px solid rgba(0, 200, 255, 0.25)"
-                        borderRadius="xl"
-                        px={{ base: 3, sm: 4 }}
-                        py={{ base: 2, sm: 2.5 }}
-                    >
-                        <Text
-                            fontSize={{ base: "lg", sm: "xl" }}
-                            fontWeight="bold"
-                            color="#00C8FF"
-                            lineHeight="1.1"
-                        >
-                            3+
-                        </Text>
-                        <Text fontSize="xs" color="#94A3B8">
-                            Years Experience
-                        </Text>
-                    </Box>
-
-                    <Box
                         position="relative"
                         overflow="hidden"
                         borderRadius="2xl"

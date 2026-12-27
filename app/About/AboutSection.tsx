@@ -17,7 +17,7 @@ export const aboutData = {
     subtitle:
         "Full-stack developer focused on clean architecture, responsive UI, and containerized web applications.",
     paragraphs: [
-        "I'm Karam Ghanem, a full-stack developer based in Latakia, Syria, with 3+ years of experience building modern web applications using Next.js, TypeScript, and Prisma ORM. I focus on turning requirements into maintainable interfaces, reliable data layers, and clean user experiences.",
+        "I'm Karam Ghanem, a Software Engineering graduate (2026) and full-stack developer based in Latakia, Syria, building web applications with Next.js, TypeScript, and Prisma ORM. I focus on turning requirements into maintainable interfaces, reliable data layers, and clean user experiences.",
         "I hold a Bachelor's degree in Informatics Engineering (Software Engineering & Information Systems) from Latakia University. Alongside a variety of hands-on training projects, my recent work focuses on applying solid engineering practices to both the frontend and the backend.",
         "Beyond shipping features, I care about server-side RBAC, repeatable environments with Docker Compose, and clear documentation. I'm comfortable working in both English-first codebases and Arabic workflows.",
     ],
@@ -30,7 +30,7 @@ export const aboutData = {
                 "TypeScript",
                 "Chakra UI v3",
                 "Material UI",
-                "Radix UI",
+                "Tailwind CSS",
                 "next-themes",
             ],
         },
@@ -40,7 +40,7 @@ export const aboutData = {
         },
         {
             category: "Backend & Database",
-            items: ["Prisma ORM", "MySQL", "Redis (Caching)"],
+            items: ["Prisma ORM", "MySQL", "Redis (Caching)", "Zod", "NextAuth"],
         },
         {
             category: "Architecture & Reliability",

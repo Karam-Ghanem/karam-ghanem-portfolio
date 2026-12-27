@@ -18,35 +18,26 @@ export const servicesData = [
     {
         number: "01",
         title: "Frontend Development",
-        description:
-            "Crafting responsive interfaces with Next.js, TypeScript, and Chakra UI v3 with light/dark color mode support.",
-        items: [
-            "Accessible menus & interactive UI states",
-            "next-themes color mode & responsive layouts",
-            "Clean component structure & metadata setup",
-        ],
+        description: "Responsive interfaces with Next.js App Router, React and TypeScript.",
+        items: ["Chakra UI, Tailwind CSS & Material UI", "TanStack React Query & Zustand", "React Hook Form"],
     },
     {
         number: "02",
-        title: "Full-Stack Architecture",
-        description:
-            "Building end-to-end Next.js applications with structured server logic, caching, and relational schemas.",
-        items: [
-            "React Query data fetching & synchronization",
-            "Prisma ORM modeling & relational queries",
-            "Server-side RBAC & protected workflows",
-        ],
+        title: "Backend & Database",
+        description: "APIs and relational data models built with Prisma ORM and MySQL.",
+        items: ["Next.js API Routes & REST APIs", "Zod input validation", "NextAuth with role-based access"],
     },
     {
         number: "03",
-        title: "Containerization & Docs",
-        description:
-            "Packaging applications for repeatable local and production runs with clear portfolio documentation.",
-        items: [
-            "Docker Compose for app & database services",
-            "Build verification & environment checks",
-            "Portfolio-ready README & architecture notes",
-        ],
+        title: "Performance & Reliability",
+        description: "Keeping data correct and responses fast under concurrent requests.",
+        items: ["Atomic transactions & idempotency", "Redis caching & rate limiting", "k6 load-testing scripts"],
+    },
+    {
+        number: "04",
+        title: "DevOps & AI Integration",
+        description: "Containerized apps, deployment and AI features.",
+        items: ["Docker & Docker Compose", "Vercel deployment", "Google Gemini API"],
     },
 ];
 
