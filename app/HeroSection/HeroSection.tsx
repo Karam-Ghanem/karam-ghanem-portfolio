@@ -69,7 +69,7 @@ export function HeroSection() {
                         color="#F8FAFC"
                         overflowWrap="anywhere"
                     >
-                        Karam Ghanem
+                        Karam Ghanaem
                     </Heading>
 
                     <Text
@@ -77,7 +77,10 @@ export function HeroSection() {
                         color="#94A3B8"
                         lineHeight={{ base: 1.65, md: 1.75 }}
                     >
-                        I build full-stack web apps with Next.js and TypeScript, backed by Prisma ORM and MySQL, from the database schema to the interface.
+                        Building production-ready commerce platforms with clean architecture and
+                        real-world workflows. Highlighted by the containerized Nike Store
+                        full-stack build featuring React Query, Prisma ORM, and an AI shopping
+                        assistant.
                     </Text>
 
                     <Flex
@@ -97,7 +100,7 @@ export function HeroSection() {
                             px={6}
                             w={{ base: "100%", sm: "auto" }}
                         >
-                            <a href="/#projects">View my work</a>
+                            <a href="#projects">View Nike Store</a>
                         </Button>
 
                         <Button
@@ -122,7 +125,7 @@ export function HeroSection() {
                             _hover={{ bg: "whiteAlpha.100" }}
                             w={{ base: "100%", sm: "auto" }}
                         >
-                            <a href="/#contact">
+                            <a href="#contact">
                                 <Icon as={FiMail} />
                                 Contact
                             </a>
@@ -193,7 +196,7 @@ export function HeroSection() {
                     >
                         <NextImage
                             src="/Karam-Ghanem.png"
-                            alt="Karam Ghanem"
+                            alt="Karam Ghanaem"
                             fill
                             sizes="(max-width: 640px) 100vw, 360px"
                             style={{ objectFit: "cover", objectPosition: "top" }}
@@ -201,6 +204,29 @@ export function HeroSection() {
                         />
                     </Box>
 
+                    <Box
+                        position="absolute"
+                        bottom={{ base: "-12px", sm: "-16px" }}
+                        right={{ base: "8px", sm: "-14px" }}
+                        zIndex={2}
+                        bg="#0B152B"
+                        border="1px solid rgba(0, 200, 255, 0.25)"
+                        borderRadius="xl"
+                        px={{ base: 3, sm: 4 }}
+                        py={{ base: 2, sm: 2.5 }}
+                    >
+                        <Text
+                            fontSize={{ base: "lg", sm: "xl" }}
+                            fontWeight="bold"
+                            color="#00C8FF"
+                            lineHeight="1.1"
+                        >
+                            1
+                        </Text>
+                        <Text fontSize="xs" color="#94A3B8">
+                            Featured Build
+                        </Text>
+                    </Box>
                 </Box>
             </Flex>
         </Box>
